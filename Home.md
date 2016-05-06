@@ -7,6 +7,7 @@ An emailing tools web application, offering the following services:
 
 # Technologies
 * Application type: RESTful Single Page Application
+* Architecture: Microservices
 * Backend: Spring Boot
 * Frontend: AngularJS + Bootstrap
 * Integration platform: OpenShift
