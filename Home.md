@@ -1,5 +1,5 @@
 # Overview
-An emailing tools web application, offering the following services:
+An emailing tools API + web application, offering the following services:
 * Email bulk sender
 * Email validator
 * Email extractor
