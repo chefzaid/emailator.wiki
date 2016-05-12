@@ -6,12 +6,12 @@ An emailing tools web application, offering the following services:
 * Email forwarder
 
 # Technologies
-* Application type: RESTful Single Page Application
-* Architecture: Microservices
+* Architecture: Microservices + RESTful Single Page Application
 * Backend: Spring Boot
 * Frontend: AngularJS + Bootstrap
+* Database: Postgres
 * Integration platform: OpenShift
-* Database: MySQL / Postgres??
+* CI & QA: Jenkins + Sonar
 
 # Future improvements
 * Mobile app (Android)
@@ -19,4 +19,4 @@ An emailing tools web application, offering the following services:
 
 # Marketing and monetization
 * The services should be free, Ads will support the fees
-* Could be marketed with job Search websites
+* Could be marketed with job search websites
