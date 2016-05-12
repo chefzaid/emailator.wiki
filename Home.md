@@ -12,6 +12,7 @@ An emailing tools web application, offering the following services:
 * Database: Postgres
 * Integration platform: OpenShift
 * CI & QA: Jenkins + Sonar
+
 => Decide for DB: Why not MariaDB? For Angular: Why not Angular2?
 
 # Future improvements
