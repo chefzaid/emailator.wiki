@@ -1,6 +1,10 @@
 
 ### Installation
 
+This installation is for Postgres 9.4 on Linux Ubuntu 16.04.
+
+Update the repository sources:
+
 `sudo su`
 
 `touch /etc/apt/sources.list.d/pgdg.list`
@@ -9,8 +13,9 @@
 
 Add the following line
 
-`deb http://apt.postgresql.org/pub/repos/apt/ YOUR_UBUNTU_VERSION_HERE-pgdg main`
+`deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main
 
+Then run:
 
 `apt-get update`
 
@@ -36,9 +41,10 @@ and give your password when prompted. The password text will be hidden from the 
 Type Control+D or \q to exit the posgreSQL prompt.
 
 To create the first database, which we will call "emailator", simply type:
+
 `sudo -u postgres createdb emailator`
 
-Then to activate the extension, for "Postgresql 9.3"+ install the adminpack "extension" in the "postgres" database:
+Then to activate the extension, install the adminpack "extension" in the "postgres" database:
 
 `sudo -u postgres psql`
 
