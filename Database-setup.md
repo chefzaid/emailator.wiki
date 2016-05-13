@@ -13,7 +13,7 @@ Update the repository sources:
 
 Add the following line
 
-`deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main
+`deb http://apt.postgresql.org/pub/repos/apt/ xenial-pgdg main`
 
 Then run:
 
