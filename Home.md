@@ -13,8 +13,6 @@ An emailing tools API + web application, offering the following services:
 * Integration platform: OpenShift
 * CI & QA: Jenkins + Sonar
 
-=> Decide for DB: Why not MariaDB? For Angular: Why not Angular2?
-
 # Future improvements
 * Mobile app (Android)
 * Datamining
@@ -22,3 +20,7 @@ An emailing tools API + web application, offering the following services:
 # Marketing and monetization
 * The services should be free, Ads will support the fees
 * Could be marketed with job search websites
+
+# Decisions to make
+* Any benefits in using H2 in dev environment instead of Postgres? 
+* Why not Angular2? Is it worth it? Learning curve?
