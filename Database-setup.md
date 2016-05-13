@@ -36,9 +36,7 @@ Set a password for the "postgres" database role using the command:
 
 `\password postgres`
 
-and give your password when prompted. The password text will be hidden from the console for security purposes.
-
-Type Control+D or \q to exit the posgreSQL prompt.
+and give your password when prompted. Type Control+D or \q to exit the posgreSQL prompt.
 
 To create the first database, which we will call "emailator", simply type:
 
