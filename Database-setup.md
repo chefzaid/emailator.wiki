@@ -47,3 +47,31 @@ Then to activate the extension, install the adminpack "extension" in the "postgr
 `sudo -u postgres psql`
 
 `CREATE EXTENSION adminpack;`
+
+
+
+### Allow Remote Connections
+
+Edit the following file:
+
+`nano /etc/postgresql/9.4/main/pg_hba.conf`
+
+Append the following configuration lines to give access to 10.10.29.0/24 network:
+
+`host all all 192.168.1.0/24 trust`
+
+
+`nano /etc/postgresql/9.4/main/postgresql.conf`
+
+Find configuration line that read as follows:
+
+`listen_addresses='localhost'`
+
+Next set IP address(es) to listen on; you can use comma-separated list of addresses; defaults to ‘localhost’, and ‘*’ is all ip address:
+
+`listen_addresses='*'`
+
+
+Then restart Postgres
+
+`service postgresql restart`
