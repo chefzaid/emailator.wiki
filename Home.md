@@ -22,5 +22,4 @@ An emailing tools API + web application, offering the following services:
 * Could be marketed with job search websites
 
 # Decisions to make
-* Any benefits in using H2 in dev environment instead of Postgres? 
-* Why not Angular2? Is it worth it? Learning curve?
+* Angular2? Learning curve?
