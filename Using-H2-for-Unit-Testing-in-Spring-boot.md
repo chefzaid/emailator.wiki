@@ -11,7 +11,7 @@ You add the H2 driver dependency to your POM:
 	</dependency>
 
 
-Create a new application properties file denoted "application-test.properties" with the following content:
+Create a new application properties file denoted `application-test.properties` with the following content:
 
 	spring.datasource.url = jdbc:h2:~/testdb;DB_CLOSE_ON_EXIT=FALSE
 	spring.datasource.username = sa
