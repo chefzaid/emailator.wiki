@@ -4,15 +4,11 @@ To configure Spring Boot with H2:
 
 You add the H2 driver dependency to your POM:
 
-`<dependency>`
-
-	`<groupId>com.h2database</groupId>`
-
-	`<artifactId>h2</artifactId>`
-
-	`<scope>test</scope>`
-
-`</dependency>`
+	<dependency>
+		<groupId>com.h2database</groupId>
+		<artifactId>h2</artifactId>
+		<scope>test</scope>
+	</dependency>
 
 
 Create a new application properties file denoted "application-test.properties" with the following content:
