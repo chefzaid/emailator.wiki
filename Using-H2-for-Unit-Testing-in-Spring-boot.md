@@ -26,3 +26,12 @@ Then add the following annotation to your test classes:
 `@ActiveProfiles("test")`
 
 That's it, after that when you run your tests they will use the H2 database instead of seeking to connect the real DB.
+
+
+To seed a database for testing you need to create two scripts one to populate the tables and another to empty them. For that matter we create the two SQL scripts `seed.sql` with `INSERT` statements and `purge.sql` with `DELETE` statements, we put them in the test resources build path, and then reference them with the following annotations on test classes:
+
+	@SqlGroup({ 
+		@Sql(executionPhase = ExecutionPhase.BEFORE_TEST_METHOD, scripts = "classpath:database/seed.sql"),
+		@Sql(executionPhase = ExecutionPhase.AFTER_TEST_METHOD, scripts = "classpath:database/purge.sql") })
+
+Then in the body of the class you autowire your DAO bean, and use it to fetch data and assert on its result.
