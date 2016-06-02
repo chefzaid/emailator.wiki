@@ -56,7 +56,7 @@ Edit the following file:
 
 `nano /etc/postgresql/9.4/main/pg_hba.conf`
 
-Append the following configuration lines to give access to 10.10.29.0/24 network:
+Append the following configuration lines to give access to 192.168.1.0/24 network:
 
 `host all all 192.168.1.0/24 trust`
 
