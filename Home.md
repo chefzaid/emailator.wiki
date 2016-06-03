@@ -19,8 +19,8 @@ An emailing tools API + web application, offering the following services:
 
 # Marketing and monetization
 * Ads will support the fees for the free plan, no ads for premium plans
-* The free plan is for lightweight load ( < 200 requests / day), 
-* Pricing table for premium plans to support heavy load (+ 1000 requests / day)
+* The free plan is for lightweight load ( < 100 requests / day), 
+* Pricing table for premium plans to support heavy load (+ 100 requests / day)
 * Could be marketed with job search websites and enterprises that go into mailing campaigns
 
 # Decisions to make
