@@ -14,6 +14,7 @@ An emailing tools API + web application, offering the following services:
 * CI & QA: Jenkins + Sonar/PMD
 
 # Future improvements
+* Desktop app
 * Mobile app (Android)
 * Datamining and reporting
 
