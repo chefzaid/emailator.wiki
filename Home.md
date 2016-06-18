@@ -6,7 +6,7 @@ An emailing tools API + web application, offering the following services:
 * Email Forwarder
 
 # Technologies
-* Architecture: Microservices + RESTful Single Page Application
+* Architecture: Microservices + RESTful Multi Page Application
 * Backend: Spring Boot
 * Frontend: AngularJS + Bootstrap
 * Database: Postgres
