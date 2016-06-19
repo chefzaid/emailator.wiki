@@ -7,5 +7,3 @@ Local templates: iLevel and Progressus
 Check for more:
 
 http://freehtml5.co/
-
-https://bootswatch.com/
