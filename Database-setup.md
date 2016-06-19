@@ -1,7 +1,7 @@
 
 ### Installation
 
-This installation is for Postgres 9.4 on Linux Ubuntu 16.04 with "openssh-server" installed.
+This installation is for Postgres 9.4 on Linux Ubuntu 16.04.
 
 Update the repository sources:
 
