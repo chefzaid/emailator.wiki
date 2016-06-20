@@ -5,7 +5,7 @@ An emailing tools API + web application, offering the following services:
 * Email Extractor
 * Email Forwarder
 
-The main motivation is that existing solutions are desktop application, no web or mobile. Meanwhile the goal of this app is to be primarily web-based, then have a mobile app, then meet the other end with a desktop app.
+The main motivation is that the existing solutions are desktop application, no web or mobile. Meanwhile the goal of this app is to be primarily web-based, then have a mobile app, then meet the other end with a desktop app.
 
 # Technologies
 * Architecture: Microservices + RESTful Multi Page Application
