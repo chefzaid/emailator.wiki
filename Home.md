@@ -9,10 +9,10 @@ The main motivation is that the existing solutions are desktop application, no w
 
 # Technologies
 * Architecture: Microservices + RESTful Multi Page Application
-* Backend: Spring Boot
+* Backend: Spring Boot + Jersey
 * Frontend: AngularJS + Bootstrap
-* Database: Postgres
-* Integration platform: OpenShift
+* Database: PostgreSQL
+* Cloud Provider: OpenShift
 * CI & QA: Jenkins + Sonar/PMD
 
 # Future improvements
