@@ -30,6 +30,3 @@ The main motivation is that the existing solutions are desktop application, no w
 * The free plan is for lightweight load ( < 100 requests / day), 
 * Pricing table for premium plans to support heavy load (+ 100 requests / day)
 * Could be marketed with job search websites and enterprises that do mailing campaigns
-
-# Decisions to make
-* Angular 2 or 1? Learning curve?
