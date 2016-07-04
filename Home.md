@@ -5,13 +5,18 @@ An emailing tools API + web application, offering the following services:
 * Email Extractor
 * Email Forwarder
 
+
+The above order is for priority of development. However, the final workflow's steps will be:
+
+Extractor -> Validator -> Bulk Sender -> Forwarder
+
 The main motivation is that the existing solutions are desktop application, no web or mobile. Meanwhile the goal of this app is to be primarily web-based, then have a mobile app, then meet the other end with a desktop app.
 
 # Technologies
 * Architecture: Microservices + RESTful Multi Page Application
-* Backend: Spring Boot + Jersey
-* Frontend: AngularJS + Bootstrap
-* Database: PostgreSQL
+* Backend: Spring Boot
+* Frontend: AngularJS 1.x + Bootstrap 3.x
+* Database: PostgreSQL 9.4
 * Cloud Provider: OpenShift
 * CI & QA: Jenkins + Sonar/PMD
 
