@@ -25,8 +25,12 @@ The main motivation is that the existing solutions are desktop application, no w
 * Desktop app
 * Datamining and reporting
 
-# Marketing and monetization
-* Ads will support the fees for the free plan, no ads for premium plans
-* The free plan is for lightweight load ( < 100 requests / day), 
-* Pricing table for premium plans to support heavy load (+ 100 requests / day)
+# Marketing
 * Could be marketed with job search websites and enterprises that do mailing campaigns
+* Check: https://dzone.com/articles/20-ways-to-quickly-promote-a-mobile-app
+
+# Monetization
+* At first it should be all free, until it gains momentum (say a thousand permanent users)
+* Ads will support the fees for the free plan, no ads for premium plans
+* The free plan is for lightweight load (less than 100 requests / day)
+* Pricing table for premium plans to support heavy load (more than 100 requests / day)
