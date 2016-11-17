@@ -1,9 +1,9 @@
 # Overview
 An emailing tools API + web application, offering the following services:
-* Email Bulk Sender
-* Email Validator
-* Email Extractor
-* Email Forwarder
+* Email Bulk Sender: Send the same email body to many email addresses individually (no CC/BCC)
+* Email Validator: Check if email addresses are valid and they are working correctly
+* Email Extractor: Extract email addresses from files using patterns and OCR (txt, docx, xslx, pdf, jpg, png)
+* Email Forwarder: We provide you with our own SMTP server and virtual inbox that only forwards to your actual inbox (useful for security, if you don't trust us with your email password)
 
 
 The above order is for priority of development. However, the final workflow's steps will be:
