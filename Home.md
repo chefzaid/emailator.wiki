@@ -13,7 +13,7 @@ Extractor -> Validator -> Bulk Sender -> Forwarder
 The main motivation is that the existing solutions are desktop application, no web or mobile. Meanwhile the goal of this app is to be primarily web-based, then have a mobile app, then meet the other end with a desktop app.
 
 # Technologies
-* Architecture: Microservices + RESTful Multi Page Application
+* Architecture: Microservices + RESTful Single Page Application
 * Backend: Spring Boot
 * Frontend: AngularJS 1.x + Bootstrap 3.x
 * Database: PostgreSQL 9.4
