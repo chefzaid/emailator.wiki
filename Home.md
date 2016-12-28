@@ -1,5 +1,5 @@
 # Overview
-An emailing tools API + web application, offering the following services:
+An Email Marketing API + web application, offering the following services:
 * Email Bulk Sender: Send the same email body to many email addresses individually (no CC/BCC)
 * Email Validator: Check if email addresses are valid and they are working correctly
 * Email Extractor: Extract email addresses from files using patterns and OCR (txt, docx, xslx, pdf, jpg, png)
@@ -23,7 +23,9 @@ The main motivation is that the existing solutions are desktop application, no w
 # Future improvements
 * Mobile app (Android)
 * Desktop app
+* Newsletters and subscribers management
 * Datamining and reporting
+* Dashboard and statistics
 
 # Marketing
 * Could be marketed with job search websites and enterprises that do mailing campaigns
@@ -34,3 +36,7 @@ The main motivation is that the existing solutions are desktop application, no w
 * Ads will support the fees for the free plan, no ads for premium plans
 * The free plan is for lightweight load (less than 100 requests / day)
 * Pricing table for premium plans to support heavy load (more than 100 requests / day)
+
+# Existing solutions
+MailChimp
+AWeber
