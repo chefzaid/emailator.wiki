@@ -20,6 +20,13 @@ The main motivation is that the existing solutions are desktop application, no w
 * Cloud Provider: OpenShift
 * CI & QA: Jenkins + Sonar/PMD
 
+# Debate
+* AngularJS 1.x is considered obsolete now. Rather do a study between Angular2, Vue, and Aurelia
+* Aurelia: more AngularJS 1 like, simple
+* Vue: seems like a good alternative to Angular2
+* Angular2: changes too fast, wth now switching to semantic versioning and releasing Angular4 is 6 months or so. Plus, most tutorial use NPM/Node for managing Angular2 dependencies, I hate that, I want to manage them in the most simple manner, no need for a dependency manager.
+* My vote goes to Aurelia for now, may switch to Vue by after.
+
 # Future improvements
 * Mobile app (Android)
 * Desktop app
@@ -40,3 +47,7 @@ The main motivation is that the existing solutions are desktop application, no w
 # Existing solutions
 * MailChimp
 * AWeber
+
+# Status
+* No development has been made to this project since the first July 2016, due to lack of time and lack of faith in its utility. Especially with MailChimp beating the market.
+* Project was started on May 2016, with some 3 hours per week were allocated to it, so in total only 24 hours were actually spent on it.
